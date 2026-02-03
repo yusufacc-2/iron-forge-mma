@@ -1,0 +1,5 @@
+.section {
+    padding-top: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+    position: relative;
+}
