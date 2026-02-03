@@ -42,7 +42,16 @@ const products = [
     }
 ];
 
+// ... (previous content)
+
+export async function generateStaticParams() {
+    return products.map((product) => ({
+        slug: product.slug,
+    }));
+}
+
 export default function ProductPage({ params }: { params: { slug: string } }) {
+    // ... (rest of the component)
     const product = products.find(p => p.slug === params.slug);
 
     if (!product) {
